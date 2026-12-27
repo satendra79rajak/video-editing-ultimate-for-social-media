@@ -1,0 +1,35 @@
+{
+  "_comment": "Copy the desired server block(s) into your Antigravity / Claude Code / Cursor MCP config file. All servers below are 100% free and open-source.",
+  "mcpServers": {
+    "video-audio-mcp": {
+      "_repo": "https://github.com/misbahsy/video-audio-mcp",
+      "_setup": "git clone https://github.com/misbahsy/video-audio-mcp && cd video-audio-mcp && uv sync",
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/ABSOLUTE/PATH/TO/video-audio-mcp",
+        "run",
+        "server.py"
+      ]
+    },
+    "ffmpeg-mcp-server": {
+      "_repo": "https://github.com/Sujal261/ffmpeg-mcp-server",
+      "_setup": "git clone https://github.com/Sujal261/ffmpeg-mcp-server && cd ffmpeg-mcp-server && pip install mcp fastmcp",
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/ffmpeg-mcp-server/server.py"
+      ],
+      "env": {
+        "FFMPEG_EXECUTABLE": "ffmpeg"
+      }
+    },
+    "ffmpeg-llm-timeline": {
+      "_repo": "https://github.com/Mnehmos/mnehmos.ffmpeg-llm.mcp",
+      "_setup": "git clone https://github.com/Mnehmos/mnehmos.ffmpeg-llm.mcp && cd mnehmos.ffmpeg-llm.mcp && npm install && npm run build",
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/mnehmos.ffmpeg-llm.mcp/dist/index.js"
+      ]
+    }
+  }
+}
